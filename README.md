@@ -1,10 +1,24 @@
 # Disinfo Detector
 
-Disinfo Detector is a small project I built using Python. Its purpose is to analyze news and help identify information that may be misleading or unreliable.
+Disinfo Detector is a Python application designed to analyze news and help identify information that may be misleading or unreliable.
 
-The application uses three AI providers: Google Gemini, OpenRouter and Groq. Each model analyzes the submitted content independently. Their results are then combined into one final report.
+The application uses three AI providers: Google Gemini, OpenRouter and Groq. Each model analyzes the submitted content independently, and their results are combined into one final report.
 
-The idea behind the project is simple: instead of relying on the opinion of a single AI model, compare several analyses and see where they agree or disagree.
+The idea is to compare several AI analyses instead of relying on a single model, making it easier to identify agreements, differences and potentially suspicious claims.
+
+## Screenshots
+
+### Main Interface
+
+![Main Interface](screenshots/main-page.png)
+
+### Analysis Results
+
+![Analysis Results](screenshots/analysis-result.png)
+
+### AI Engines
+
+![AI Engines](screenshots/ai-engines.png)
 
 ## Features
 
@@ -13,7 +27,7 @@ The idea behind the project is simple: instead of relying on the opinion of a si
 - Analysis of images and documents.
 - Support for English, Ukrainian, Russian and Polish.
 - History of previous analyses.
-- Simple web interface built with Streamlit.
+- Web interface built with Streamlit.
 
 ## Technologies
 
